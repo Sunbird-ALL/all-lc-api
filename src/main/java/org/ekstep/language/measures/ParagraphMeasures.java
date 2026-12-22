@@ -31,6 +31,7 @@ public class ParagraphMeasures {
         SyllableMap.loadSyllables("gu");
         SyllableMap.loadSyllables("or");
         SyllableMap.loadSyllables("ne");
+        SyllableMap.loadSyllables("as");
     }
 
 
