@@ -23,6 +23,7 @@ public class WordMeasures {
         SyllableMap.loadSyllables("gu");
         SyllableMap.loadSyllables("or");
         SyllableMap.loadSyllables("ne");
+        SyllableMap.loadSyllables("as");
     }
 
     public static WordComplexity getWordComplexity(String language, String word) {
